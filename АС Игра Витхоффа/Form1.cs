@@ -20,7 +20,7 @@ namespace АС_Игра_Витхоффа
         int n = 0; // первая кучка
         int m = 0; // вторая кучка
         bool playerMove; // переменная хранящая булевое значение "ходит игрок или нет"
-
+        // ffff
         // метод начала игры
         private void buttonStart(object sender, EventArgs e)
         {
